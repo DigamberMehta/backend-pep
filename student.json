@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Rahul Sharma",
+    "email": "rahulsharma@gmail.com",
+    "age": 20,
+    "course": "Computer Science"
+  },
+  {
+    "id": 2,
+    "name": "Priya Patel",
+    "email": "priyapatel@gmail.com",
+    "age": 21,
+    "course": "Mathematics"
+  },
+  {
+    "id": 3,
+    "name": "Arjun Kumar",
+    "email": "arjunkumar@gmail.com",
+    "age": 19,
+    "course": "Physics"
+  },
+  {
+    "id": 4,
+    "name": "Ananya Singh",
+    "email": "ananyasingh@gmail.com",
+    "age": 22,
+    "course": "Chemistry"
+  },
+  {
+    "id": 5,
+    "name": "Rohan Gupta",
+    "email": "rohangupta@gmail.com",
+    "age": 20,
+    "course": "Biology"
+  }
+]
